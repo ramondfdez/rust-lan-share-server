@@ -1,0 +1,21 @@
+[package]
+name = "lan-share-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Comparte carpetas en tu red local"
+
+[build-dependencies]
+tauri-build.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+lan-share-server = { path = "../lan-share-server" }
+local-ip-address.workspace = true
+qrcode.workspace = true
+serde.workspace = true
+tauri.workspace = true
+tauri-plugin-dialog.workspace = true
+tauri-plugin-opener.workspace = true
+tokio.workspace = true

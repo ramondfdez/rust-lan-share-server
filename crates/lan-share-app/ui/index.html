@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LAN Share</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar" data-tauri-drag-region>
+        <div class="traffic-space" data-tauri-drag-region></div>
+        <div class="brand" data-tauri-drag-region>
+          <span class="brand-mark" id="brand-mark"></span>
+          <span class="brand-name">LAN Share</span>
+        </div>
+
+        <nav class="nav">
+          <p class="nav-label">General</p>
+          <button class="nav-item active" data-view="share">
+            <span class="nav-icon" data-icon="share"></span>
+            <span>Compartir</span>
+          </button>
+          <button class="nav-item" data-view="activity">
+            <span class="nav-icon" data-icon="activity"></span>
+            <span>Actividad</span>
+            <span class="nav-badge" id="activity-badge" hidden>0</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-foot">
+          <div class="status-card">
+            <div class="status-line">
+              <i class="dot" id="status-dot"></i>
+              <strong id="status-text">Detenido</strong>
+            </div>
+            <p id="status-sub">Sin compartir ninguna carpeta</p>
+          </div>
+          <p class="version">Versión 0.1.0 · Solo lectura</p>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar" data-tauri-drag-region>
+          <h1 id="view-title" data-tauri-drag-region>Compartir</h1>
+        </header>
+        <div class="content">
+          <section id="view-share" class="view"></section>
+          <section id="view-activity" class="view" hidden></section>
+        </div>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
